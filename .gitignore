@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.class
+*.sqlite*
+dados.json
+historico.txt
+recibo.html
+*.tmp
+
+# Arquivos locais que podem conter dados pessoais ou credenciais
+.env
+.env.*
+*.key
+*.pem
+*.pfx

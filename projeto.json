@@ -1,0 +1,10 @@
+{
+  "nome": "Rodadas e Placar",
+  "linguagem": "Python",
+  "descricao": "Gera rodadas de turno único e calcula a classificação por resultados informados.",
+  "execucao": "python app.py '{\"times\":[\"A\",\"B\"],\"jogos\":[{\"casa\":\"A\",\"fora\":\"B\",\"gols_casa\":2,\"gols_fora\":1}]}'",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
